@@ -1,6 +1,6 @@
 ---
 candidate_name: "Uday Tiwari"
-github_repo: "[YOUR PUBLIC GITHUB URL]"
+github_repo: "https://github.com/uday-tiwari21/FIPL-Winter-Assessment.git"
 llm_models: ["none"]
 embedding_model: "none"
 retrieval: "BM25 + TF-IDF cosine similarity + token coverage + exact identifier matching"
